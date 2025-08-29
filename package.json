@@ -1,0 +1,28 @@
+{
+  "name": "mini-stack-overflow",
+  "version": "1.0.0",
+  "description": "Mini Stack Overflow clone",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:client\" \"npm run dev:server\"",
+    "dev:client": "cd client && npm run dev",
+    "dev:server": "cd server && npm run dev",
+    "build": "npm run build:client && npm run build:server",
+    "build:client": "cd client && npm run build",
+    "build:server": "cd server && npm run build",
+    "start": "cd server && npm run start"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.85.5",
+    "concurrently": "^8.2.1",
+    "express": "^5.1.0",
+    "nodemailer": "^6.9.5"
+  },
+  "devDependencies": {
+    "@types/nodemailer": "^6.4.9"
+  }
+}
